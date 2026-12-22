@@ -1,0 +1,6 @@
+{
+  "name": "LeadRelay",
+  "description": "Automated service lead distribution platform with fair provider rotation, PostgreSQL transactional guarantees, real-time dashboards, and webhook-verified subscriptions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
